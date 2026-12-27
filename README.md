@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Md Salauddin 👋
 
-<!--
-**MdSalauddin-01/MdSalauddin-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student developer who builds REST APIs, web apps and mobile apps. Most of my work so far is in **Java with Spring Boot**, **TypeScript with NestJS**, and **React Native**.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, TypeScript, JavaScript, PHP, SQL, HTML
+- **Backend:** Spring Boot, NestJS, Express, TypeORM
+- **Mobile:** React Native, Expo
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, Maven, npm
+
+## Selected projects
+
+Built by me and my group.
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Library Management System](https://github.com/MdSalauddin-01/library-management-system) | REST API to manage books, issue and return copies, and list overdue loans | Java 21, Spring Boot, JDBC, MySQL |
+| [Student Directory App](https://github.com/MdSalauddin-01/MAD-Final-Task) | Mobile app to search, add and remove students, with a statistics screen and its own small API | React Native, Expo, TypeScript, Express |
+| [Freelance Job Board](https://github.com/MdSalauddin-01/-project-simulator-Md-Salauddin) | Clients post jobs, freelancers apply, and admins manage users | PHP (MVC), PDO, MySQL |
+| [NestJS API Labs](https://github.com/MdSalauddin-01/ADVANCED_PROGRAMMING_IN_WEB_TECHNOLOGY) | Four APIs covering modules, input validation, file upload and a product inventory with a database | NestJS, TypeORM, PostgreSQL |
+| [Google Sign-In Demo](https://github.com/MdSalauddin-01/APWJ-Assignment) | OAuth 2.0 login with a protected dashboard and security logging | Java, Spring Security |
