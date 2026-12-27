@@ -23,3 +23,7 @@ Built by me and my group.
 | [Freelance Job Board](https://github.com/MdSalauddin-01/-project-simulator-Md-Salauddin) | Clients post jobs, freelancers apply, and admins manage users | PHP (MVC), PDO, MySQL |
 | [NestJS API Labs](https://github.com/MdSalauddin-01/ADVANCED_PROGRAMMING_IN_WEB_TECHNOLOGY) | Four APIs covering modules, input validation, file upload and a product inventory with a database | NestJS, TypeORM, PostgreSQL |
 | [Google Sign-In Demo](https://github.com/MdSalauddin-01/APWJ-Assignment) | OAuth 2.0 login with a protected dashboard and security logging | Java, Spring Security |
+
+## Team project
+
+- [CampuTrade](https://github.com/ArcticMan0/CampuTrade): Campus marketplace mobile app. I built the My List, listing details, edit and sold history screens. React Native, Expo.
