@@ -24,6 +24,7 @@ Built by me and my group.
 | [NestJS API Labs](https://github.com/MdSalauddin-01/ADVANCED_PROGRAMMING_IN_WEB_TECHNOLOGY) | Four APIs covering modules, input validation, file upload and a product inventory with a database | NestJS, TypeORM, PostgreSQL |
 | [Google Sign-In Demo](https://github.com/MdSalauddin-01/APWJ-Assignment) | OAuth 2.0 login with a protected dashboard and security logging | Java, Spring Security |
 
-## Team project
+## Team projects
 
 - [CampuTrade](https://github.com/ArcticMan0/CampuTrade): Campus marketplace mobile app. I built the My List, listing details, edit and sold history screens. React Native, Expo.
+- [FarmerBD Backend](https://github.com/shafikulnayem10/FarmerBD-Backend): REST API for an agricultural supply chain platform. I built the first version of the transporter part, which the team later extended. NestJS, TypeORM, PostgreSQL.
