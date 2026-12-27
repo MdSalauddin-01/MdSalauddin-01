@@ -1,6 +1,8 @@
 # Hi, I'm Md Salauddin 👋
 
-I'm a student developer who builds REST APIs, web apps and mobile apps. Most of my work so far is in **Java with Spring Boot**, **TypeScript with NestJS**, and **React Native**.
+I'm a CSE student at American International University-Bangladesh (AIUB). I build REST APIs, web apps and mobile apps. Most of my work so far is in **Java with Spring Boot**, **TypeScript with NestJS**, and **React Native**.
+
+**I'm looking for an internship.** You can reach me on [LinkedIn](https://www.linkedin.com/in/md-salauddin1/).
 
 ## Tech stack
 
